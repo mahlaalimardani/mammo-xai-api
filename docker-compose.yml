@@ -1,0 +1,9 @@
+services:
+  api:
+    build: .
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./weights:/app/weights:ro   # your unet_best.pt, classifier_best.pt, clinical_encoder.pkl
+    environment:
+      THRESHOLD: "0.34"

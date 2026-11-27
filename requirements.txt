@@ -1,0 +1,9 @@
+fastapi==0.115.6
+uvicorn[standard]==0.32.1
+python-multipart==0.0.20
+torch>=2.6
+torchvision>=0.21
+opencv-python-headless>=4.9
+numpy>=1.26
+pandas>=2.2
+scikit-learn>=1.4
